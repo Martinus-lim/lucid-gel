@@ -1,0 +1,10 @@
+{
+  "device": "mobile",
+  "genres": ["action", "shooter"],
+  "orientation": "any",
+  "multiplayer": false,
+  "summary": "First release: a gel slime that shrinks with every shot, moves by recoil and bends time in a dreamy cyber city",
+  "description": "A hardcore single-screen roguelike. Every shot costs your gel slime a piece of its body and the recoil is how you move. Hold to slow time, absorb gel to grow back, pick 1 of 3 upgrades per level and buy permanent ones between runs. One hit ends the run. All graphics, fonts and sounds are made in code.",
+  "serveDir": "/game",
+  "requestedAt": "2026-12-11T16:01:33Z"
+}
